@@ -280,7 +280,7 @@ const PortfolioNav = () => {
               aria-label="Mobile navigation"
               className="absolute right-0 top-0 flex h-full w-[min(68vw,320px)] flex-col overflow-hidden border-l border-slate-200 bg-white shadow-2xl shadow-slate-900/25 dark:border-slate-800 dark:bg-slate-950"
             >
-              <div className="flex h-19 min-h-19 shrink-0 items-center justify-between border-b border-slate-200 bg-linear-to-r from-white via-blue-50/80 to-cyan-50/70 px-4 dark:border-slate-800 dark:from-slate-950 dark:via-blue-950/40 dark:to-slate-950">
+              <div className="flex h-19 min-h-19 shrink-0 items-center justify-between border-b border-slate-200 bg-linear-to-r from-white via-blue-50/80 to-cyan-50/70 px-4 dark:border-slate-800! dark:from-slate-950 dark:via-blue-950/40 dark:to-slate-950">
                 <Link
                   href="/#home"
                   onClick={() => setIsMenuOpen(false)}
@@ -293,7 +293,7 @@ const PortfolioNav = () => {
                   ref={closeButtonRef}
                   aria-label="Close navigation menu"
                   onClick={() => setIsMenuOpen(false)}
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:border-sky-500/40 hover:bg-sky-500/10 hover:text-sky-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500/50 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:text-sky-400"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:border-sky-500/40 hover:bg-sky-500/10 hover:text-sky-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500/50 dark:border-slate-700 dark:bg-slate-950! dark:text-slate-200! dark:hover:text-sky-400"
                 >
                   <FaTimes aria-hidden="true" />
                 </button>
